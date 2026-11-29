@@ -1,8 +1,8 @@
 # ⚡ ¿Cómo se produce la electricidad en el mundo? — Dashboard interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DEL_DASHBOARD)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://plantas-electricas-chhenaov.streamlit.app)
 
-**Dashboard publicado:** URL_DEL_DASHBOARD
+**Dashboard publicado:** https://plantas-electricas-chhenaov.streamlit.app
 
 ## Descripción del proyecto
 
