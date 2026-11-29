@@ -43,8 +43,8 @@ El dashboard permite filtrar por tecnología, país, tamaño de la planta y año
 1. Instalar Python 3.10 o superior.
 2. Clonar el repositorio:
    ```bash
-   git clone URL_DEL_REPOSITORIO
-   cd NOMBRE_DEL_REPOSITORIO
+   git clone https://github.com/chhenaov/dashboard-plantas-electricas.git
+   cd dashboard-plantas-electricas
    ```
 3. (Opcional) Crear y activar un entorno virtual:
    ```bash
